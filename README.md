@@ -1,3 +1,5 @@
+<p align="left"><a href="https://hyperdrive.build/"><img src="assets/hyperdrive-logo.png" alt="Hyperdrive" width="64" height="64" /></a></p>
+
 # Hyperdrive Homebrew Tap
 
 Official Homebrew tap for Apple Silicon macOS apps by **[Hyperdrive](https://hyperdrive.build/)**.
