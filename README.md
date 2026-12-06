@@ -8,13 +8,13 @@ Official Homebrew tap for Apple Silicon macOS apps by **[Hyperdrive](https://hyp
 brew tap hyperdrive-build/tap
 ```
 
-### Lightspeak — 100% Local Apple Silicon Voice Dictation (Cohere Transcribe MLX)
+### Lightspeak — 100% Local Apple Silicon Voice Dictation (MLX)
 
 ```bash
 brew install --cask hyperdrive-build/tap/lightspeak
 ```
 
-- **Website:** [hyperdrive.build/lightspeak](https://hyperdrive.build/lightspeak/)
+- **Website:** [lightspeak.dev](https://lightspeak.dev/)
 - **Requirements:** Apple Silicon (M1–M4), macOS 14 Sonoma or later
 
 ### Statements — Zero-Upload Bank Statement PDF to Excel, CSV & QuickBooks (Apple Vision OCR)
@@ -23,7 +23,7 @@ brew install --cask hyperdrive-build/tap/lightspeak
 brew install --cask hyperdrive-build/tap/statements
 ```
 
-- **Website:** [statements.hyperdrive.build/mac](https://statements.hyperdrive.build/mac/)
+- **Website:** [statementspdf.com](https://statementspdf.com/mac/)
 - **Requirements:** Apple Silicon (M1–M4), macOS 15 Sequoia or later
 
 ---

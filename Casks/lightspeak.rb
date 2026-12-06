@@ -1,14 +1,14 @@
 cask "lightspeak" do
-  version "1.0.0"
-  sha256 "c486e3248c2671a1d6cb7fd46431051f2b26cdd38a3cf31c249f18b71b08e50b"
+  version "1.0.2"
+  sha256 "57ae52c8b50bb7f643e23cb338dadb8241744f8a7f87078de73e87f173235f0c"
 
-  url "https://hyperdrive.build/lightspeak/Lightspeak.dmg"
+  url "https://lightspeak.dev/Lightspeak.dmg"
   name "Lightspeak"
   desc "100% local Apple Silicon push-to-talk voice dictation powered by MLX"
-  homepage "https://hyperdrive.build/lightspeak/"
+  homepage "https://lightspeak.dev/"
 
   livecheck do
-    url "https://hyperdrive.build/lightspeak/appcast.xml"
+    url "https://lightspeak.dev/appcast.xml"
     strategy :sparkle, &:short_version
   end
 
