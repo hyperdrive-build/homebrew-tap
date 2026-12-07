@@ -23,6 +23,7 @@ brew install --cask hyperdrive-build/tap/lightspeak
 
 ```bash
 brew install --cask hyperdrive-build/tap/statements
+brew install --cask hyperdrive-build/tap/deckcut
 ```
 
 - **Website:** [statementspdf.com](https://statementspdf.com/mac/)
