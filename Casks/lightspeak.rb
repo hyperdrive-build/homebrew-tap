@@ -1,6 +1,6 @@
 cask "lightspeak" do
-  version "1.0.7"
-  sha256 "405a8e6a2109a5eb8fb1b63b2068dfc9ee5e0818fafccee028e1b384152aeab5"
+  version "1.0.8"
+  sha256 "0759ae601bbb4f8aa6cf1d853366598965caa58f41e6bcd9f721656d6a4e4217"
 
   url "https://lightspeak.dev/Lightspeak.dmg"
   name "Lightspeak"
