@@ -18,6 +18,7 @@ brew install --cask hyperdrive-build/tap/lightspeak
 
 - **Website:** [lightspeak.dev](https://lightspeak.dev/) · [Terminology Challenge](https://lightspeak.dev/tools/terminology-challenge) · [Dictation Speed Test](https://lightspeak.dev/tools/dictation-speed-test)
 - **Requirements:** Apple Silicon (M1–M4), macOS 14 Sonoma or later
+- **Official MCP Server (`build.hyperdrive/lightspeak`):** `claude mcp add --transport http lightspeak https://lightspeak.dev/mcp` ([MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=build.hyperdrive/lightspeak) · [`/SKILL.md`](https://lightspeak.dev/SKILL.md))
 
 ### Statements — Zero-Upload Bank Statement PDF to Excel, CSV & QuickBooks (Apple Vision OCR)
 
