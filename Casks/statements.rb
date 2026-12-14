@@ -1,6 +1,6 @@
 cask "statements" do
-  version "1.0.1"
-  sha256 "b35f91d63a01daa42926c92ff15e0a6d49de0a2ff348451b804bf05645c6f993"
+  version "1.1.25"
+  sha256 "bf97ec3e16a74a94328fd59c50da192cdca8d0bbe91c4328187ac0c0a85c9d73"
 
   url "https://statementspdf.com/Statements.dmg"
   name "Statements"
@@ -8,7 +8,7 @@ cask "statements" do
   homepage "https://statementspdf.com/mac/"
 
   depends_on arch: :arm64
-  depends_on macos: ">= :sequoia"
+  depends_on macos: ">= :sonoma"
 
   app "Statements.app"
 
