@@ -16,6 +16,9 @@ brew tap hyperdrive-build/tap
 
 ```bash
 brew install --cask hyperdrive-build/tap/lightspeak
+# Native Apple Silicon MLX CLI & 5-tool On-Device Local MCP (linked to /opt/homebrew/bin/lightspeak):
+lightspeak transcribe meeting.m4a --md
+claude mcp add lightspeak-local -- lightspeak mcp
 ```
 
 - **Website:** [lightspeak.dev](https://lightspeak.dev/) · [Terminology Challenge](https://lightspeak.dev/tools/terminology-challenge) · [Dictation Speed Test](https://lightspeak.dev/tools/dictation-speed-test)

@@ -1,6 +1,6 @@
 cask "lightspeak" do
-  version "1.2.0"
-  sha256 "98003c6fa2ee5300305738c1555f4a2d29d063a994c14b8e4130f3bf33eefe0c"
+  version "1.3.0"
+  sha256 "1fba1ce0bdfec4c6c5a13c059033a1bea12b93b03d9bb5a3b075811546a65f2d"
 
   url "https://lightspeak.dev/Lightspeak.dmg"
   name "Lightspeak"
@@ -17,6 +17,7 @@ cask "lightspeak" do
   depends_on macos: ">= :sonoma"
 
   app "Lightspeak.app"
+  binary "#{appdir}/Lightspeak.app/Contents/MacOS/WhisperOurs", target: "lightspeak"
 
   zap trash: [
     "~/Library/Application Support/Lightspeak",
