@@ -1,6 +1,6 @@
 cask "statements" do
   version "1.1.25"
-  sha256 "6889be0aafea6f2449feb0eb4a8cd3b173ba8d67c507b2bcbef740e23366a21c"
+  sha256 "34a0ce35159edc471e00ac322c9cae7c016d6c2db88d7dcc3fbfe661a67f849d"
 
   url "https://statementspdf.com/Statements.dmg"
   name "Statements"
