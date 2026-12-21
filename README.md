@@ -78,7 +78,7 @@ brew install --cask hyperdrive-build/tap/gloss
 brew install --cask hyperdrive-build/tap/ugcam
 ```
 
-- **Website:** [getugcam.com](https://getugcam.com/) · [3-Hook A/B Tester](https://getugcam.com/tools/hook-ab-test/) · [UGCam Slides (`npx ugcam-slides`)](https://getugcam.com/slides/?utm_source=github&utm_medium=readme_badge&utm_campaign=ugcam_slides)
+- **Website:** [getugcam.com](https://getugcam.com/) · [3-Hook A/B Tester](https://getugcam.com/tools/hook-ab-test/)
 
 ---
 
