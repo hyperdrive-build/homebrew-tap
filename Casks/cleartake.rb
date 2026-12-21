@@ -1,6 +1,6 @@
 cask "cleartake" do
   version "1.0.0"
-  sha256 "c7d572885941feebc45ce59b609773cfda6699418abc5728685ad48ad933dd4e"
+  sha256 "c02749a222b680043ecc2f8267ec4263c8d596aca8dc6affd92eeb67d429d89c"
 
   url "https://cleartakevideo.com/downloads/ClearTake.dmg"
   name "ClearTake"
