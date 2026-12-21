@@ -21,7 +21,7 @@ brew install --cask hyperdrive-build/tap/statements
 ```
 
 - **Website:** [statementspdf.com](https://statementspdf.com/) · [Free CSV to QBO Converter](https://statementspdf.com/tools/csv-to-qbo/) · [`/SKILL.md`](https://statementspdf.com/SKILL.md)
-- **Requirements:** Apple Silicon (M1–M4), macOS 15 Sequoia or later
+- **Requirements:** Apple Silicon (M1–M4), macOS 14 Sonoma or later
 
 ### Lightspeak — 100% Local Apple Silicon Voice Dictation (MLX)
 
