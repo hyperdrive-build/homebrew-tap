@@ -1,6 +1,6 @@
 cask "roomier" do
   version "1.0.0"
-  sha256 "c079b0294654bd19e9f301e3a0ce979548ce69d96e9dd9f18319ab71826237f4"
+  sha256 "1b0bf00a2ff12b8b8b9542b0cdc089fd97b793397a1fcf6df3c27554a59b1dee"
 
   url "https://useroomier.com/downloads/Roomier-#{version}.dmg"
   name "Roomier"

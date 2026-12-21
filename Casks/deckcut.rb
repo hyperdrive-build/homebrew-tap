@@ -1,6 +1,6 @@
 cask "deckcut" do
-  version "1.0.0"
-  sha256 "61fef890cea7725869c1e022721b0c12b96b9286f8d48fe1ddfa014f9ecbf181"
+  version "1.1.0"
+  sha256 "b8b58086abf0341505318847cf42bdc5389e300f133fe9c35ac8bbe27cf5df85"
 
   url "https://deckcut.com/Deckcut.dmg"
   name "Deckcut"
